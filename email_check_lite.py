@@ -26,7 +26,7 @@ MAX_LINES = 100_000
 
 ROLE = {"admin", "billing", "contact", "enquiries", "hello", "help", "hr", "info", "jobs", "marketing",
         "noreply", "no-reply", "office", "orders", "postmaster", "press", "sales", "support", "team", "webmaster"}
-# A short starter list. The cloud version uses a list of over 100,000 throwaway domains.
+# A short starter list. The cloud version uses a list of over 10,000 throwaway domains.
 DISPOSABLE = {"mailinator.com", "guerrillamail.com", "10minutemail.com", "tempmail.com", "temp-mail.org",
               "yopmail.com", "trashmail.com", "sharklasers.com", "getnada.com", "dispostable.com",
               "throwawaymail.com", "maildrop.cc", "fakeinbox.com", "mintemail.com", "mohmal.com",

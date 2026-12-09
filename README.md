@@ -15,7 +15,7 @@
 
 Free tool that checks a list of email addresses before you send to them. It looks at the address shape, asks DNS whether the domain takes email (MX record), and flags throwaway inboxes, shared inboxes like info@, and typos like gmial.com.
 
-Need it at scale in the cloud? The pay-per-use [Email Verifier - Bulk Syntax, MX, Disposable & Role Check](https://apify.com/tidybytetools/email-verifier?utm_source=github&utm_medium=readme&utm_campaign=email-check-lite) on Apify costs $0.002 per unique email checked, repeats and blanks free. It uses a list of over 100,000 throwaway domains, flags free providers like Gmail, runs big lists in the cloud, and works from the Apify API, n8n, Make and MCP.
+Need it at scale in the cloud? The pay-per-use [Email Verifier - Bulk Syntax, MX, Disposable & Role Check](https://apify.com/tidybytetools/email-verifier?utm_source=github&utm_medium=readme&utm_campaign=email-check-lite) on Apify costs $0.002 per unique email checked, repeats and blanks free. It uses a list of over 10,000 throwaway domains, flags free providers like Gmail, runs big lists in the cloud, and works from the Apify API, n8n, Make and MCP.
 
 Plain code, not AI, so the same input always gives the same output. Runs on your own computer. Your files are never changed. MIT license. Python 3.10 and newer, on Windows, Mac and Linux.
 
@@ -63,10 +63,10 @@ Run `email-check-lite --help` to see every option.
 ## Honest limits (this is the free version)
 
 - It never sends an email or talks to a mail server, so it cannot prove a mailbox exists. It says what it checked.
-- A short starter list of throwaway domains (20). The cloud version has over 100,000.
+- A short starter list of throwaway domains (20). The cloud version has over 10,000.
 - Text file or command line input, one address at a time (no CSV columns, no parallel checks).
 
-Need more? The [Email Verifier - Bulk Syntax, MX, Disposable & Role Check](https://apify.com/tidybytetools/email-verifier?utm_source=github&utm_medium=readme&utm_campaign=email-check-lite) actor on Apify uses a list of over 100,000 throwaway domains, flags free providers like Gmail, runs big lists in the cloud, and works from the Apify API, n8n, Make and MCP.
+Need more? The [Email Verifier - Bulk Syntax, MX, Disposable & Role Check](https://apify.com/tidybytetools/email-verifier?utm_source=github&utm_medium=readme&utm_campaign=email-check-lite) actor on Apify uses a list of over 10,000 throwaway domains, flags free providers like Gmail, runs big lists in the cloud, and works from the Apify API, n8n, Make and MCP.
 
 ## Tests
 
