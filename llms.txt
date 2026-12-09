@@ -1,0 +1,9 @@
+# email-check-lite
+
+> Check email lists before you send: shape, mail server (MX), throwaway inboxes, shared inboxes and typos.
+
+- Install: pip install git+https://github.com/tidybytetools/email-check-lite
+- Command: email-check-lite --help
+- Exit codes: 0 ok, 1 some items failed, 2 bad input
+- Cloud version (pay per use): https://apify.com/tidybytetools/email-verifier
+- License: MIT
