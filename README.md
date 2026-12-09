@@ -10,14 +10,14 @@
 # email-check-lite
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/email-check-lite/blob/main/LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Tests](https://github.com/tidybytetools/email-check-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/email-check-lite/actions/workflows/tests.yml)
 
 Free tool that checks a list of email addresses before you send to them. It looks at the address shape, asks DNS whether the domain takes email (MX record), and flags throwaway inboxes, shared inboxes like info@, and typos like gmial.com.
 
 Need it at scale in the cloud? The pay-per-use [Email Verifier - Bulk Syntax, MX, Disposable & Role Check](https://apify.com/tidybytetools/email-verifier?utm_source=github&utm_medium=readme&utm_campaign=email-check-lite) on Apify costs $0.002 per unique email checked, repeats and blanks free. It uses a list of over 100,000 throwaway domains, flags free providers like Gmail, runs big lists in the cloud, and works from the Apify API, n8n, Make and MCP.
 
-Plain code, not AI, so the same input always gives the same output. Runs on your own computer. Your files are never changed. MIT license. Python 3.9 and newer, on Windows, Mac and Linux.
+Plain code, not AI, so the same input always gives the same output. Runs on your own computer. Your files are never changed. MIT license. Python 3.10 and newer, on Windows, Mac and Linux.
 
 Also searched as: ES: verificar correos electrónicos / PT: verificar e-mails / DE: E-Mail-Adressen prüfen / FR: vérifier des adresses e-mail / JA: メールアドレス検証
 
